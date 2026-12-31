@@ -1,5 +1,11 @@
 # 架构
 
+> **Alluxio 开源版与 Alluxio AI (企业版)**
+>
+> 本页介绍使用主节点的 Alluxio 开源版。
+> Alluxio AI (企业版) 采用去中心化、无主节点的架构。
+> 请参阅 [Alluxio AI (企业版) 中文文档](https://documentation.alluxio.io/ee-ai-cn)与[Alluxio AI (企业版) 架构白皮书（英文）](https://www.alluxio.io/whitepaper/alluxio-architecture-a-decentralized-data-acceleration-layer-for-the-ai-era)。
+
 ## Architecture Overview
 
 Alluxio作为大数据和机器学习生态系统中的新增数据访问层，可位于任何持久化存储系统（如Amazon S3、Microsoft Azure 对象存储、Apache HDFS或OpenStack Swift）和计算框架（如Apache Spark、Presto或Hadoop MapReduce）之间，但是Alluxio本身并非持久化存储系统。使用Alluxio作为数据访问层可带来诸多优势：

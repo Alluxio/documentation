@@ -1,5 +1,11 @@
 # Architecture
 
+> **Alluxio Open Source and Alluxio AI (Enterprise)**
+>
+> This page describes Alluxio Open Source, which uses master nodes.
+> Alluxio AI (Enterprise) uses a decentralized, master-less architecture.
+> See the [Alluxio AI (Enterprise) documentation](https://documentation.alluxio.io/ee-ai-en) and the [Alluxio AI (Enterprise) architecture white paper](https://www.alluxio.io/whitepaper/alluxio-architecture-a-decentralized-data-acceleration-layer-for-the-ai-era).
+
 ## Architecture Overview
 
 Alluxio serves as a new data access layer in the big data and machine learning ecosystem.

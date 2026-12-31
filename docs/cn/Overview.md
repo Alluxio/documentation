@@ -1,5 +1,11 @@
 # Alluxio概览
 
+> **Alluxio 开源版与 Alluxio AI (企业版)**
+>
+> 本文档介绍使用主节点的 Alluxio 开源版。
+> Alluxio AI (企业版) 采用去中心化、无主节点的架构。
+> 请参阅 [Alluxio AI (企业版) 中文文档](https://documentation.alluxio.io/ee-ai-cn)与[Alluxio AI (企业版) 架构白皮书（英文）](https://www.alluxio.io/whitepaper/alluxio-architecture-a-decentralized-data-acceleration-layer-for-the-ai-era)。
+
 ## 什么是 Alluxio
 Alluxio 是世界上第一个面向基于云的数据分析和人工智能的开源的[数据编排技术](https://www.alluxio.io/blog/data-orchestration-the-missing-piece-in-the-data-world/)。
 它为数据驱动型应用和存储系统构建了桥梁, 将数据从存储层移动到距离数据驱动型应用更近的位置从而能够更容易被访问。
